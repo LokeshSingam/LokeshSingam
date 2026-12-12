@@ -1,36 +1,76 @@
-# Hi, I'm Lokesh Singam
+# Hi, I'm Lokesh Singam 👋
 
-I'm a Computer Science student at Rowan University interested in
-software engineering, data systems, and applied machine learning.
+I'm a Computer Science student at Rowan University interested in software engineering, data systems, and applied machine learning.
 
-I enjoy building applications and understanding how the systems
-behind them work.
+I build projects to strengthen my understanding of application development, databases, and working with real-world data. I enjoy learning how systems work and turning that knowledge into practical software.
 
-## Technologies
+## Technical Skills
 
-- Languages: Java, Python, C/C++, SQL, Rust
-- Tools: Git, Maven, Pandas, SQLite
-- Areas: Application development, data analysis, and machine learning
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, C, C++, SQL, Rust |
+| Application Development | JavaFX, Flask |
+| Data & Machine Learning | Pandas, scikit-learn, Apache DataFusion |
+| Databases | SQLite |
+| Development Tools | Git, GitHub, Maven, VS Code, Jupyter |
 
-## Selected Projects
+## Featured Projects
 
 ### NYC Taxi Data Analysis
-Analyzes NYC Yellow Taxi Parquet data using Rust and Apache DataFusion.
-Uses SQL and the DataFrame API to explore monthly trip activity,
-revenue, fares, and payment-type metrics.
+**Rust · Apache DataFusion · SQL · Parquet**
 
-[View project](https://github.com/LokeshSingam/nyc-taxi-datafusion-analysis)
+Analyzes NYC Yellow Taxi trip data using SQL and the DataFrame API.
+
+- Aggregates trip counts, total revenue, and average fares by pickup month.
+- Examines average tips and tip-to-total ratios by payment type.
+- Demonstrates working with Parquet files and analytical queries in Rust.
+
+[Explore the repository →](https://github.com/LokeshSingam/nyc-taxi-datafusion-analysis)
 
 ### Java Calculator
-A calculator with console and JavaFX interfaces, built with Java and Maven.
+**Java · JavaFX · Maven**
 
-[View project](https://github.com/LokeshSingam/JavaCalculator)
+A calculator application with console and graphical interfaces.
+
+- Provides a console interface and a JavaFX desktop interface.
+- Uses Maven for dependency management and building the application.
+- Includes commands for running both versions locally.
+
+[Explore the repository →](https://github.com/LokeshSingam/JavaCalculator)
 
 ### Personal Portfolio
-My portfolio website, with information about my work and resume.
+**HTML · GitHub Pages**
 
-[View source](https://github.com/LokeshSingam/MySite)
+My personal website presenting my background, projects, and resume.
+
+- Brings my work and professional information together.
+- Provides access to my resume.
+- Includes the website source code.
+
+[Explore the repository →](https://github.com/LokeshSingam/MySite)
+
+## Team Project Contribution
+
+### SonarConnect — Chatroom Application
+**Java · Maven · Message Storage**
+
+Contributed to a team chatroom project by implementing message storage and connecting it to the server.
+
+- Implemented a synchronized message storage component.
+- Added validation for null and blank inputs.
+- Added tests for message storage and server integration.
+
+[View my pull request →](https://github.com/GrubbiestHat96/Chatroom-Team-3-Ravens/pull/14)
+
+## Current Focus
+
+- Strengthening my data structures and algorithms skills.
+- Building maintainable applications with clear documentation.
+- Developing my knowledge of backend systems and machine learning.
+- Preparing for software engineering interviews.
 
 ## Opportunities
 
-I'm interested in software engineering internships and entry-level roles.
+I'm seeking software engineering internships and entry-level opportunities where I can contribute, learn from experienced engineers, and grow as a developer.
+
+Thank you for exploring my work!
